@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection - Web Series & Stories</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 15px;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #f9d342;
+      text-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+
+    .category {
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      padding: 25px;
+      width: 100%;
+      max-width: 700px;
+      margin-bottom: 35px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .category:hover {
+      transform: scale(1.02);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #00d1ff;
+      border-left: 4px solid #f9d342;
+      padding-left: 10px;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    a.button {
+      display: inline-block;
+      background: linear-gradient(135deg, #00d1ff, #0066ff);
+      color: white;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+    }
+
+    a.button:hover {
+      background: linear-gradient(135deg, #f9d342, #ffb300);
+      color: #111;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    footer a {
+      color: #f9d342;
+      text-decoration: none;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📺 Collection</h1>
+
+  <!-- Category 1 -->
+  <div class="category">
+    <h2>🎬 Best for Series Download</h2>
+    <div class="link-grid">
+      <a href="https://manvichughwebseries.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://jayesummers.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://ukvau.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://storywatchflix.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://aylxstarstory.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://worldactressflix.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://arparoy.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://arparoycollection.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://nikitavaidreels.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://sites.google.com/view/arpa-roy/home" class="button" target="_blank">Visit Now</a>
+    </div>
+  </div>
+
+  <!-- Category 2 -->
+  <div class="category">
+    <h2>📖 Read Story</h2>
+    <div class="link-grid">
+      <a href="https://storylinestorebook.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://elizaibarrastory.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://storyflixtam.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://storytimearpa.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://pratikshastory.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://rekhamonasarkar.blogspot.com" class="button" target="_blank">Visit Now</a>
+    </div>
+  </div>
+
+  <!-- Category 3 -->
+  <div class="category">
+    <h2>🌐 Random Web Visit</h2>
+    <div class="link-grid">
+      <a href="https://tixwebs.blogspot.com" class="button" target="_blank">Visit Now</a>
+      <a href="https://instareelsgirl.blogspot.com" class="button" target="_blank">Visit Now</a>
+    </div>
+  </div>
+
+  <script>
+    // Optional JS for fun animation
+    document.querySelectorAll('.button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.style.transform = 'scale(0.95)';
+        setTimeout(() => btn.style.transform = '', 150);
+      });
+    });
+  </script>
+</body>
+</html>
